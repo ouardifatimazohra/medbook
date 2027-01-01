@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: medbook
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/medbook}
+    username: ${DB_USERNAME:medbook}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true
